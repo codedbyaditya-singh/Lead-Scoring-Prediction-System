@@ -109,7 +109,7 @@ The application allows users to:
 
 ### 🏠 Home Page
 
-![Dashboard](UI_Screenshots/Project_Dashboard.png)
+![Dashboard](UI_screenshots/Project_Dashboard.png)
 
 ---
 
@@ -117,15 +117,16 @@ The application allows users to:
 ---
 ### 🎯 High Probability Prediction
 
-![Heigh prediction](UI_Screenshots/Heigh_prediction.png)
+![Heigh prediction](UI_screenshots/Heigh_prediction.png)
 
 ### 🎯Medium Probability Prediction
 
-![Medium prediction](UI_Screenshots/Medium_prediction.png)
+![Medium prediction](UI_screenshots/Medium_prediction.png)
 
 ### 🎯 Low Probability Prediction
 
-![Low prediction](UI_Screenshots/Low_prediction.png)
+![Low prediction](UI_screenshots/Low_prediction.png)
+
 ---
 
 ## ▶️ Installation
