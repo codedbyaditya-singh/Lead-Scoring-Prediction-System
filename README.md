@@ -107,7 +107,7 @@ The application allows users to:
 ---
 ## 📸 Application Screenshots
 
-### 🏠 Home Page
+### 🏠 Application Dashboard
 
 ![Dashboard](UI_screenshots/Project_Dashboard.png)
 
