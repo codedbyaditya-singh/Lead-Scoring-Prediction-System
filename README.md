@@ -105,6 +105,28 @@ The application allows users to:
 - Receive basic business recommendations based on prediction results
 
 ---
+## 📸 Application Screenshots
+
+### 🏠 Home Page
+
+![Dashboard](UI_Screenshots/Project_Dashboard.png)
+
+---
+
+### 📊 Prediction Result
+---
+### 🎯 High Probability Prediction
+
+![Heigh prediction](UI_Screenshots/Heigh_prediction.png)
+
+### 🎯Medium Probability Prediction
+
+![Medium prediction](UI_Screenshots/Medium_prediction.png)
+
+### 🎯 Low Probability Prediction
+
+![Low prediction](UI_Screenshots/Low_prediction.png)
+---
 
 ## ▶️ Installation
 
